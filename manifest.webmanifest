@@ -6,8 +6,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f8f5ef",
-  "theme_color": "#f4a4c7",
+  "background_color": "#e9e3da",
+  "theme_color": "#e94f83",
   "icons": [
     {
       "src": "call-hero-hq.webp",
